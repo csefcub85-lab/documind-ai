@@ -1,0 +1,17 @@
+name: Unzip source
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o DocuMind-AI-source.zip
+          rm DocuMind-AI-source.zip
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Unzip full source" || echo "nothing"
+          git push
