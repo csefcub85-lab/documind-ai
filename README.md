@@ -23,19 +23,19 @@ document — with the exact **page citation** for every claim.
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20DB-FF6B35?style=for-the-badge)](https://www.trychroma.com)
 [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-LLM-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev)
 
-[![Status](https://img.shields.io/badge/Status-Live-22C55E?style=for-the-badge)](https://documind-ai.onrender.com)
+[![Status](https://img.shields.io/badge/Status-Live-22C55E?style=for-the-badge)](https://documind-ai-49w3.onrender.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-6D5CFF?style=for-the-badge)](#-contributing)
 
 <br/>
 
-<a href="https://documind-ai.onrender.com">
+<a href="https://documind-ai-49w3.onrender.com">
   <img src="https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20WEBSITE-Try%20DocuMind%20AI%20Now-6d5cff?style=for-the-badge" alt="Try DocuMind AI live" height="46"/>
 </a>
 
 <br/><br/>
 
-**🌐 Live:** [documind-ai.onrender.com](https://documind-ai.onrender.com)
+**🌐 Live:** [documind-ai-49w3.onrender.com](https://documind-ai-49w3.onrender.com)
 &nbsp;·&nbsp; No account needed — continue as guest
 &nbsp;·&nbsp; [About the developer](#-developer)
 
