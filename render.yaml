@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: documind-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && cd frontend && npm install && VITE_API_URL=same-origin npm run build
+    startCommand: FRONTEND_DIST=$PWD/frontend/dist uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY
+        sync: false
